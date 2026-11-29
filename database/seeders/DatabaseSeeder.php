@@ -249,5 +249,7 @@ Staff: tour notes and room resets."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
